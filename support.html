@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NetSentinel — Support</title>
-<meta name="description" content="Help for NetSentinel Security on iPhone and iPad: network scans, likely cameras, Tracker Finder, Shield and Location, Encrypted DNS, notifications, and deleting your data.">
+<meta name="description" content="Help for NetSentinel Security on iPhone and iPad: network scans, likely cameras, Tracker Finder, Wi-Fi Safety and Location, notifications, and deleting your data.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0A1322" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
@@ -111,7 +111,7 @@
       each other (client isolation). There NetSentinel may only find the router and your own device. That's how
       the network is set up, and NetSentinel can't see past it.</li>
       <li>On an IPv6-only Wi-Fi network, Network shows “Can't scan this network”: the scan checks the
-      network's IPv4 addresses, and there are none. Shield and Tracker Finder still work there.</li>
+      network's IPv4 addresses, and there are none. Wi-Fi Safety and Tracker Finder still work there.</li>
       <li>Some devices sleep or stay quiet until they're used. Tap Scan to scan again (on iPhone you can also
       pull down on Network).</li>
     </ul>
@@ -159,37 +159,20 @@
     places. When a tag has been separated from its owner, its signal changes, and NetSentinel lists it as
     “Find My tag (away from owner)” with the potential trackers.</p>
 
-    <h2 id="location">Shield and Location</h2>
+    <h2 id="location">Wi-Fi Safety and Location</h2>
     <h3>Why does NetSentinel ask for Location?</h3>
     <p>iOS only lets NetSentinel read the name of the Wi-Fi network you're on, and its access point address,
-    while it has Location access with Precise Location on, or while its Encrypted DNS is set up in Shield.
+    while it has Location access with Precise Location on.
     NetSentinel uses them to tell networks apart, check the Wi-Fi's security and spot look-alike networks. It
     never reads or stores where you are.</p>
-    <p>To allow it, tap <span class="ui">Continue</span> under Shield's findings, or on the banner on Network,
+    <p>To allow it, tap <span class="ui">Continue</span> under Wi-Fi Safety's findings, or on the banner on Network,
     then choose Allow While Using App and keep Precise on. If you've answered before, the button reads
     <span class="ui">Open Settings</span> instead. In iOS Settings › Privacy &amp; Security › Location Services ›
     NetSentinel, choose While Using the App and turn on Precise Location.</p>
     <h3>Can I use NetSentinel without Location?</h3>
-    <p>Yes. Network scans, Tracker Finder, VPN watch and Encrypted DNS work without it, and with Encrypted DNS
-    set up, iOS shares the Wi-Fi name anyway. Without the Wi-Fi name, Shield skips its Wi-Fi security and
-    look-alike network checks, and alerts about new devices pause on networks NetSentinel can't tell apart.
+    <p>Yes. Network scans and Tracker Finder work without it. Without the Wi-Fi name, Wi-Fi Safety skips its
+    Wi-Fi security and look-alike network checks, and alerts about new devices pause on networks NetSentinel can't tell apart.
     Network then shows “New-device alerts are paused on this network”.</p>
-
-    <h2 id="dns">Encrypted DNS</h2>
-    <h3>How do I turn on Encrypted DNS?</h3>
-    <ol>
-      <li>In Shield, choose a resolver under Encrypted DNS, or choose Custom and enter a DNS-over-HTTPS address
-      that starts with https://.</li>
-      <li>Tap <span class="ui">Install Encrypted DNS</span>.</li>
-      <li>Open iOS Settings › General › VPN &amp; Device Management › DNS and choose NetSentinel Shield.</li>
-    </ol>
-    <p>The card shows DoH ACTIVE once iOS uses it. Your DNS lookups then go to the resolver you chose, under its
-    privacy policy. AdGuard DNS, marked BLOCKS TRACKERS, also blocks ad and tracker domains across your device;
-    if a site or app stops working, try Quad9 or Cloudflare, which don't block ads.</p>
-    <h3>How do I turn it off or remove it?</h3>
-    <p>To stop using it for now, choose Automatic in iOS Settings › General › VPN &amp; Device Management › DNS.
-    To remove it, tap <span class="ui">Remove</span> on the Encrypted DNS card in Shield. To switch resolvers,
-    choose another one and tap <span class="ui">Update resolver</span>.</p>
 
     <h2 id="notifications">Notifications</h2>
     <h3>I'm not getting notifications.</h3>
@@ -197,9 +180,9 @@
     <span class="ui">Turn On</span> there, or <span class="ui">Turn On in Settings</span> if you turned them off
     before, which opens iOS Settings › Notifications › NetSentinel. NetSentinel notifies you about new devices
     on a network it has scanned before,
-    risky services, trackers that stay near you, and Wi-Fi or VPN problems, and marks the most serious ones Time
+    risky services, trackers that stay near you and unsafe Wi-Fi, and marks the most serious ones Time
     Sensitive.</p>
-    <p>Tracker, Wi-Fi and VPN alerts need NetSentinel open. While it's in the background, iOS decides when
+    <p>Tracker and Wi-Fi alerts need NetSentinel open. While it's in the background, iOS decides when
     NetSentinel may check your network (Background App Refresh must be on in iOS Settings › General), so some
     alerts only appear when you open the app. Every alert is also listed under the bell at the top of Network, or
     in Alerts in the sidebar on iPad.</p>
