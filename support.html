@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NetSentinel — Support</title>
-<meta name="description" content="Help for NetSentinel Security on iPhone and iPad: network scans, likely cameras, Tracker Finder, Wi-Fi Safety and Location, notifications, and deleting your data.">
+<meta name="description" content="Help for NetSentinel Security on iPhone, iPad and Mac: network scans, likely cameras, Tracker Finder, Wi-Fi Safety and Location, notifications, and deleting your data.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0A1322" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
@@ -86,18 +86,18 @@
 
   <main id="main">
     <h1>NetSentinel Support</h1>
-    <p class="meta">NetSentinel Security for iPhone and iPad · Luke Turner</p>
+    <p class="meta">NetSentinel Security for iPhone, iPad and Mac · Luke Turner</p>
 
     <div class="card">
       <p><strong>Email:</strong>
       <a href="mailto:lptgators@gmail.com?subject=NetSentinel%20Support">lptgators@gmail.com</a></p>
-      <p class="note">Tell us your device, iOS version and what happened, and we'll get back to you.</p>
+      <p class="note">Tell us your device, its iOS or macOS version and what happened, and we'll get back to you.</p>
     </div>
 
     <p class="note">Below, <span class="ui">Network</span> means the Network tab on iPhone, or Network in the
     sidebar on iPad. <span class="ui">Settings</span> means NetSentinel's own settings: the gear at the top of
     Network on iPhone, or above the sidebar on iPad. <span class="ui">iOS Settings</span> means the Settings
-    app.</p>
+    app. On a Mac, see <a href="#mac">NetSentinel for Mac</a>.</p>
 
     <h2 id="scanning">Scanning your network</h2>
     <h3>A scan finds few or no devices.</h3>
@@ -198,6 +198,33 @@
     <p>Erasing doesn't change the trusted devices kept in your private iCloud. To remove one from iCloud, open
     it and tap <span class="ui">Remove from trusted devices</span> while Sync trusted devices is on; the
     <a href="privacy.html#icloud">privacy policy</a> explains how to remove the rest.</p>
+
+    <h2 id="mac">NetSentinel for Mac</h2>
+    <p>NetSentinel for Mac works on its own: it doesn't need or pair with NetSentinel on iPhone or iPad. Its
+    window has Overview, Network Map, Port Audit, Bluetooth, Camera &amp; Mic, Wi-Fi Safety and Alerts in the sidebar.
+    <span class="ui">Settings</span> is NetSentinel › Settings (⌘,) or the gear in the menu bar.</p>
+    <h3>Permissions</h3>
+    <p>NetSentinel asks for Local Network access when it first scans, and for Bluetooth and notifications when
+    the intro ends. To change them later, open System Settings › Privacy &amp; Security (Local Network,
+    Bluetooth, Location Services) or System Settings › Notifications › NetSentinel. Location is optional and only
+    lets macOS share the Wi-Fi name: click <span class="ui">Show network name</span> in Wi-Fi Safety.</p>
+    <h3>Hardware addresses and makers</h3>
+    <p>On a Mac, Network Map shows each device's hardware (MAC) address from the Mac's own table of nearby
+    devices, and its maker from the address. Devices that use a private (randomized) address show
+    “Private address”. For more makers, use <span class="ui">Settings › Vendor database</span> to download
+    the full IEEE registry.</p>
+    <h3>Camera &amp; Mic</h3>
+    <p>Camera &amp; Mic shows ON when an app turns on your Mac's camera or microphone, keeps a timeline of the
+    changes and notifies you. macOS names the app recording audio (macOS 14.2 and later) but not the app using
+    the camera. NetSentinel never records audio or video and asks for no camera or microphone permission.</p>
+    <h3>The menu bar, and quitting</h3>
+    <p>Closing the window keeps NetSentinel running in the menu bar, where it keeps watching and alerting. Click
+    its icon for a quick audit, the latest alert and <span class="ui">Open Command Center</span>; click the
+    power button there to quit. To start it when you log in, turn on <span class="ui">Open NetSentinel at
+    login</span> in Settings. While it runs, it rescans your network every 15 minutes.</p>
+    <h3>Deleting your data on a Mac</h3>
+    <p><span class="ui">Settings › Privacy › Erase all scan history and alerts</span> also removes the camera
+    and microphone history. Moving NetSentinel to the Trash doesn't delete its data, so erase it first.</p>
 
     <h2 id="ai">AI servers and AI Check</h2>
     <h3>What does the AI tag on a port mean?</h3>

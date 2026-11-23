@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NetSentinel — Privacy Policy</title>
-<meta name="description" content="Privacy policy for NetSentinel Security on iPhone and iPad: what the app accesses on your device and why, where that information is kept, and how to delete it. Nothing is collected.">
+<meta name="description" content="Privacy policy for NetSentinel Security on iPhone, iPad and Mac: what the app accesses on your device and why, where that information is kept, and how to delete it. Nothing is collected.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0A1322" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
@@ -103,7 +103,8 @@
     advertising, crash-reporting or other third-party SDKs, and it never sends your scan results or any other
     data to us or to anyone else on our behalf. It doesn't track you across apps or websites.</p>
     <p>If you allow it in your device's settings (on iPhone and iPad: Settings › Privacy &amp; Security ›
-    Analytics &amp; Improvements), Apple may share crash reports and app usage statistics with developers. Apple
+    Analytics &amp; Improvements; on a Mac: System Settings › Privacy &amp; Security › Analytics &amp;
+    Improvements), Apple may share crash reports and app usage statistics with developers. Apple
     handles this under its own privacy policy, and you can turn it off there at any time.</p>
 
     <h2 id="device">What the app uses on your device, and why</h2>
@@ -114,7 +115,9 @@
       its name, maker and model when the device announces them, and its open services. If you run a deep audit
       on a device, NetSentinel also reads the greeting its services send, to identify their software, and asks
       any web service it finds for its home page and its list of AI models, to recognise AI servers and agents
-      left open on the network. This traffic stays on your local network. iOS doesn't let apps read other devices' hardware (MAC) addresses.</li>
+      left open on the network. This traffic stays on your local network. iOS doesn't let apps read other devices' hardware (MAC) addresses. On
+      a Mac, NetSentinel also reads the Mac's own table of nearby devices' hardware addresses, which macOS keeps
+      for every network connection, and looks up each address's maker in a list of manufacturer prefixes.</li>
       <li><strong>Bluetooth.</strong> To spot trackers such as AirTag and other Find My accessories, Tile,
       Samsung SmartTag and Google Find My Device tags, NetSentinel listens for the Bluetooth Low Energy signals
       nearby devices broadcast and measures how strong they are. It never connects to them. The list of nearby
@@ -122,14 +125,16 @@
       and the alerts it raises.</li>
       <li><strong>Location, only for the Wi-Fi name.</strong> iOS lets NetSentinel read the name of the Wi-Fi
       network you're on, and its access point address, only while it has Location access with Precise Location
-      on. NetSentinel asks for Location only to read these, so it
+      on; macOS, only while it has Location access. NetSentinel asks for Location only to read these, so it
       can tell networks apart, check the Wi-Fi's
       security and spot look-alike networks. It never reads your location or coordinates. The network name and
       access point address are stored on your device. The network name can appear in alert text on that
       device, and while iCloud sync is on it's saved with each device you mark as trusted in your private
       iCloud (see <a href="#icloud">iCloud</a>). Without Location, NetSentinel still works; only those checks,
       and alerts about new devices on networks it can't tell apart, pause.</li>
-      <li><strong>Camera.</strong> NetSentinel for iPhone and iPad doesn't use the camera.</li>
+      <li><strong>Camera.</strong> NetSentinel for iPhone and iPad doesn't use the camera. On a Mac it only
+      notices when the camera or microphone turns on or off (see <a href="#mac">If you use NetSentinel on a
+      Mac</a>).</li>
       <li><strong>AI Check.</strong> AI Check looks through text you paste or type, or a file you choose, for
       content people can't see but an AI assistant reads, such as invisible characters or concealed text in a
       web page or PDF. The check runs on your device with ordinary code: no AI model or online service is
@@ -137,7 +142,7 @@
       the file you choose. The text, the file and the result aren't saved; they're gone when you clear the box
       or close the app.</li>
       <li><strong>Notifications.</strong> To warn you about new devices on your network, trackers that stay near
-      you, risky services, and unsafe Wi-Fi. NetSentinel creates these notifications on your
+      you, risky services, unsafe Wi-Fi and, on a Mac, the camera or microphone turning on. NetSentinel creates these notifications on your
       device.</li>
       <li><strong>Files you choose.</strong> If you export a PDF security report, it's created on your device and
       goes only where you share or save it. On a Mac, if you import a manufacturer list (oui.csv), NetSentinel
@@ -163,11 +168,14 @@
     network it's on (its Wi-Fi name and address range, or its router's address), the name of the device that
     trusted it, and when. We can't see this data, and Apple's iCloud terms apply. Alerts raised on an iPhone or
     iPad stay on that device.</p>
-    <p>On iPhone and iPad you can turn this off in NetSentinel's <span class="ui">Settings › iCloud › Sync
+    <p>On a Mac, the same sync lets NetSentinel on your other Macs trust the same devices, and alerts raised on a
+    Mac stay on that Mac.</p>
+    <p>You can turn this off in NetSentinel's <span class="ui">Settings › iCloud › Sync
     trusted devices</span>. Turning it off, or erasing data in NetSentinel's Settings, doesn't delete what's
     already in iCloud. To remove one device from iCloud, open it in NetSentinel and tap
     <span class="ui">Remove from trusted devices</span> while Sync trusted devices is on. To remove all of
-    NetSentinel's data from iCloud, use the iCloud settings on your device (Settings › your name › iCloud),
+    NetSentinel's data from iCloud, use the iCloud settings on your device (Settings › your name › iCloud,
+    or System Settings › your name › iCloud on a Mac),
     where you can manage the data apps keep in your iCloud storage.</p>
 
     <h2 id="storage">What's stored on your device, and for how long</h2>
@@ -175,7 +183,8 @@
     scans, the devices it has seen on each network, the devices you trust, up to 500 recent alerts, and what it
     remembers about each network it has checked (its name, access point addresses, security type and when it
     was seen), plus your settings and the Bluetooth tags you mark as yours. On iPhone and iPad this storage is
-    protected by iOS data protection. Older scans and alerts are replaced as new ones arrive; everything else
+    protected by iOS data protection. On a Mac it's NetSentinel's own sandboxed storage, which also holds up to
+    300 camera and microphone changes and any manufacturer list you imported. Older scans and alerts are replaced as new ones arrive; everything else
     stays until you erase it in Settings or delete the app. Your settings and the tags you mark as yours stay
     until you delete the app, or until you tap <span class="ui">Not mine, keep watching</span> on a tag.</p>
 
@@ -189,7 +198,8 @@
       <li>To clear only alerts, open Alerts, tap <span class="ui">⋯</span> and choose
       <span class="ui">Clear history</span>.</li>
       <li>Deleting NetSentinel from your iPhone or iPad removes its scan history, alerts and settings from that
-      device.</li>
+      device. On a Mac, moving NetSentinel to the Trash doesn't delete its data, so erase it in Settings first;
+      the same Erase also removes the camera and microphone history there.</li>
       <li>For copies in iCloud, see <a href="#icloud">iCloud</a>.</li>
     </ul>
 
@@ -204,15 +214,16 @@
     <p>NetSentinel has no in-app purchases or subscriptions, so it never handles payment details.</p>
 
     <h2 id="choices">Your choices</h2>
-    <p>You can turn off any permission at any time in your device's Settings: Local Network, Bluetooth and
-    Location under Privacy &amp; Security, and notifications under Notifications › NetSentinel. NetSentinel keeps
+    <p>You can turn off any permission at any time in your device's Settings (System Settings on a Mac): Local
+    Network, Bluetooth and Location under Privacy &amp; Security, and notifications under Notifications › NetSentinel. NetSentinel keeps
     working with what's left: without Bluetooth it still scans your
     network, and without Location it still finds devices and trackers.</p>
 
     <h2 id="mac">If you use NetSentinel on a Mac</h2>
-    <p>On a Mac, NetSentinel also notices when the camera or microphone turns on or off and keeps a history of
-    those changes on that Mac, with the app names macOS reports; it never records audio or video. Where macOS
-    allows it, it also lists the network connections of other apps on that Mac. This information stays on that
+    <p>On a Mac, NetSentinel also notices when the camera or microphone turns on or off, from the state macOS
+    reports for each device, and shows which apps macOS says are using the microphone. It never records,
+    receives or stores audio or video, and it needs no camera or microphone permission. It keeps a history of
+    the last 300 changes on that Mac and can alert you when one turns on. This information stays on that
     Mac.</p>
 
     <h2 id="children">Children</h2>
