@@ -86,10 +86,11 @@
 
   <main id="main">
     <h1>NetSentinel Privacy Policy</h1>
-    <p class="meta">Effective 14 November 2026 · Luke Turner</p>
+    <p class="meta">Effective 22 November 2026 · Luke Turner</p>
 
     <div class="card">
-      <p>NetSentinel checks your network and the Bluetooth devices around you on your own device. It has no
+      <p>NetSentinel checks your network, the Bluetooth devices around you and the text or files you give AI
+      Check, all on your own device. It has no
       accounts, no servers of its own, no analytics, no ads and no in-app purchases. We don't collect, store,
       sell or share your personal information.</p>
     </div>
@@ -111,8 +112,9 @@
       you're using, NetSentinel contacts the addresses on that network, checks a set of common service ports and
       listens for the names and services devices announce (Bonjour). This shows each device's network address,
       its name, maker and model when the device announces them, and its open services. If you run a deep audit
-      on a device, NetSentinel also reads the greeting its services send, to identify their software. This
-      traffic stays on your local network. iOS doesn't let apps read other devices' hardware (MAC) addresses.</li>
+      on a device, NetSentinel also reads the greeting its services send, to identify their software, and asks
+      any web service it finds for its home page and its list of AI models, to recognise AI servers and agents
+      left open on the network. This traffic stays on your local network. iOS doesn't let apps read other devices' hardware (MAC) addresses.</li>
       <li><strong>Bluetooth.</strong> To spot trackers such as AirTag and other Find My accessories, Tile,
       Samsung SmartTag and Google Find My Device tags, NetSentinel listens for the Bluetooth Low Energy signals
       nearby devices broadcast and measures how strong they are. It never connects to them. The list of nearby
@@ -128,6 +130,12 @@
       iCloud (see <a href="#icloud">iCloud</a>). Without Location, NetSentinel still works; only those checks,
       and alerts about new devices on networks it can't tell apart, pause.</li>
       <li><strong>Camera.</strong> NetSentinel for iPhone and iPad doesn't use the camera.</li>
+      <li><strong>AI Check.</strong> AI Check looks through text you paste or type, or a file you choose, for
+      content people can't see but an AI assistant reads, such as invisible characters or concealed text in a
+      web page or PDF. The check runs on your device with ordinary code: no AI model or online service is
+      involved, and nothing is sent anywhere. NetSentinel reads the clipboard only when you use Paste, and only
+      the file you choose. The text, the file and the result aren't saved; they're gone when you clear the box
+      or close the app.</li>
       <li><strong>Notifications.</strong> To warn you about new devices on your network, trackers that stay near
       you, risky services, and unsafe Wi-Fi. NetSentinel creates these notifications on your
       device.</li>
